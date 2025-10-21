@@ -1,5 +1,7 @@
 # SXE_tarea8
 
+(ARCHIVO .yml EN LA MASTER)
+
 Crear un fichero `docker-compose.yml` con los servicios requeridos.
 
 Por medio de IntelliJ, se crea el archivo `docker-compose.yml` que define los siguientes servicios:
